@@ -1,8 +1,10 @@
 {
-  "name": "foundry-mcp-integration",
+  "name": "@iflow-mcp/foundry-vtt-mcp",
   "version": "0.6.0",
   "description": "MCP server that bridges Foundry VTT game data with Claude Desktop",
-  "private": true,
+  "bin": {
+    "foundry-vtt-mcp": "packages/mcp-server/dist/index.js"
+  },
   "workspaces": [
     "packages/*",
     "shared"
